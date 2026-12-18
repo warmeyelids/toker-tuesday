@@ -4,10 +4,10 @@ body {
 h1 {
   color: olivedrab;
   text-align: center;
-  font-size: 10vw;
+  font-size: clamp(2rem, 10vw, 5rem);
 }
 p {
   color: indigo;
   text-align: center;
-  font-size: 3vw;
+  font-size: clamp(1rem, 3vw, 2rem);
 }
