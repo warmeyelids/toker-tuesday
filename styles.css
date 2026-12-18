@@ -4,7 +4,10 @@ body {
 h1 {
   color: olivedrab;
   text-align: center;
+  font-size: 10vw;
 }
 p {
   color: indigo;
+  text-align: center;
+  font-size: 3vw;
 }
