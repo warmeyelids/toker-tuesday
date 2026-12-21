@@ -6,16 +6,57 @@ h1 {
   font-family: "Oi", serif;
   color: olivedrab;
   text-align: center;
-  font-size: clamp(2rem, 10vw, 5rem);
+  font-size: clamp(3rem, 10vw, 5rem);
   font-weight: 100;
+  margin-bottom: 0.25rem;
 }
+
+h2 {
+  font-family: "Oi", serif;
+  color: deeppink;
+  text-align: center;
+  font-size: clamp(1rem, 8vw, 4rem);
+  font-weight: 100;
+  margin-bottom: 0.1rem;
+  margin-top: 0.25rem;
+}
+
+h2 + p {
+  margin-top: 0;
+}
+
 p {
   font-family: "IBM Plex Mono", monospace;
   color: indigo;
   text-align: center;
-  font-size: clamp(1rem, 3vw, 2rem);
+  font-size: clamp(0.3rem, 3vw, 1rem);
   font-weight: 500;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
 }
+
+strong {
+  font-family: "IBM Plex Mono", monospace;
+  color: deeppink;
+  text-align: center;
+  font-size: clamp(0.3rem, 3vw, 1rem);
+  font-weight: 700;
+}
+
+.box {
+  border: 2px ridge black;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: right;
+  box-sizing: border-box;
+  max-width: 450px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+  background-color: mistyrose;
+}
+
+
 
 .oi-regular {
   font-family: "Oi", serif;
