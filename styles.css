@@ -1,10 +1,35 @@
+:root {
+  /* solid inks */
+  --kelly:  #67b346;
+  --indigo: #484d7a;
+  --pink:   #ff48b0;
+
+  /* mixes and tints */
+  --olive:  #678c3f;   /* kelly + 30% pink */
+  --paper:  #fff4fa;   /* 6% pink */
+  --blush:  #ffe4f3;   /* 15% pink */
+  --sage:   #c2d1b2;   /* 40% olive */
+
+  /* overlaps */
+  --plum:   #481654;   /* indigo + pink */
+  --rust:   #673330;   /* kelly + pink */
+  --night:  #1d3621;   /* indigo + kelly */
+}
+
 body {
-  background-color: lavenderblush;
+  background-color: var(--paper);
+}
+
+header {
+  background-color: var(--paper);
+  color: var(--olive);
+  padding: 0;
+  text-align: center;
 }
 
 h1 {
   font-family: "Oi", serif;
-  color: olivedrab;
+  color: var(--olive);
   text-align: center;
   font-size: clamp(3rem, 10vw, 5rem);
   font-weight: 100;
@@ -13,7 +38,7 @@ h1 {
 
 h2 {
   font-family: "Oi", serif;
-  color: deeppink;
+  color: var(--pink);
   text-align: center;
   font-size: clamp(1rem, 8vw, 4rem);
   font-weight: 100;
@@ -27,7 +52,7 @@ h2 + p {
 
 p {
   font-family: "IBM Plex Mono", monospace;
-  color: indigo;
+  color: var(--indigo);
   text-align: center;
   font-size: clamp(1rem, 3vw, 1rem);
   font-weight: 500;
@@ -36,23 +61,71 @@ p {
 }
 
 strong {
-  font-family: "IBM Plex Mono", monospace;
-  color: deeppink;
-  text-align: center;
-  font-size: clamp(1rem, 3vw, 1rem);
+  color: var(--pink);
   font-weight: 700;
 }
 
+.italic-on-hover:hover {
+  font-style: italic;
+}
+
+nav ul {
+  padding:0;
+  flex-wrap: wrap;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: clamp(1.5rem, 8vw, 2rem);
+  font-weight: 700;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap:2rem;
+  margin-top: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--pink);
+}
+
 .box {
-  border: 2px ridge black;
+  border: 2px ridge var(--night);
   border-radius: 10px;
   padding: 1rem;
   margin-left: auto;
   margin-right: auto;
-  text-align: right;
   box-sizing: border-box;
   max-width: 450px;
-  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
-  background-color: mistyrose;
+  box-shadow: 5px 5px 10px var(--plum);
+  background-color: var(--blush);
 }
 
+.riso {
+  position: relative;
+  width: min(360px, 100%);
+  aspect-ratio: 3 / 4;       
+  isolation: isolate;
+  background: var(--paper);        
+}
+
+.ink {
+  position: absolute;
+  inset: 0;
+  background-size: 100% 100%;
+  background-blend-mode: screen;   
+  mix-blend-mode: multiply;        
+}
+
+.indigo   { background-color: var(--indigo); }
+.pink  { background-color: var(--pink); transform: translate(1px, -1px); }
+.kelly { background-color: var(--kelly); transform: translate(-1px, 1px); }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, min(360px, 100%));
+  gap: 24px;                 
+  justify-content: center;
+  align-items: center;
+  padding: 24px 0;
+}
+
+.gallery .riso { width: 100%; }
