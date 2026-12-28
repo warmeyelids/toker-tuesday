@@ -113,6 +113,10 @@ nav a {
   background-color: var(--blush);
 }
 
+.box + .box {
+  margin-top: 1rem;
+}
+
 .riso {
   position: relative;
   width: min(360px, 100%);
